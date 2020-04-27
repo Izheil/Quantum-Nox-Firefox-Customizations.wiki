@@ -1,4 +1,3 @@
-## `About:config` settings
 Here you can find some useful settings to change in `About:config` page.
 
 The most relevant to note should be:
