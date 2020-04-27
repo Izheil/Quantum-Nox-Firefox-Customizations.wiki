@@ -44,7 +44,7 @@ If you want to know the exact location for profile folders:
 #### On Windows 7 and above, profile folders are in this location, by default:
 
 ```
-C:\Users\(Windows login/user name)\AppData\Roaming\Mozilla\Firefox\Profiles\(profile folder)
+C:\Users\(Your username)\AppData\Roaming\Mozilla\Firefox\Profiles\(profile folder)
 ```
 
 _If you have never used userChrome.css or userContent.css before, you will have to create a folder named "chrome" inside the profile folder, which is where you will have to place these files._
@@ -52,7 +52,7 @@ _If you have never used userChrome.css or userContent.css before, you will have 
 This is where you would have to place the files once you have created the chrome folder:
 
 ```
-C:\Users\(Windows login/user name)\AppData\Roaming\Mozilla\Firefox\Profiles\(profile folder)\chrome\
+C:\Users\(Your username)\AppData\Roaming\Mozilla\Firefox\Profiles\(profile folder)\chrome\
 ```
 
 The AppData folder is a hidden folder; to show hidden folders, open a Windows Explorer window and choose "Tools → Folder Options → View (tab) → Show hidden files and folders".
