@@ -1,5 +1,3 @@
-# Frequently Asked Questions
-
 ## How do I submit an issue?
 Issues are open, so click the issues tab below the repository name link on top of the page, and try to be as descriptive as you can be with the problem you found in any of the files of this repository. Any problem that is NOT directly related to any of the files here will be closed without further warning.
 
