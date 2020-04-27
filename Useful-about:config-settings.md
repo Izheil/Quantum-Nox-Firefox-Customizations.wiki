@@ -18,7 +18,7 @@ For the ones that can't, here are some `about:config` settings that fix a few of
 * Disable "Enable remote debugging" prompt when accessing the browser developer tools -> `devtools.debugger.prompt-connection` to _false_
 * Opened new tabs to appear at the end of the tab list (instead of next to current active tab) -> `browser.tabs.insertRelatedAfterCurrent` to _false_
 * Disable reader mode -> `reader.parse-on-load.enabled` to _false_
-* Disable Pocket -> `extensions.pocket.enabled` to _false
+* Disable Pocket -> `extensions.pocket.enabled` to _false_
 * Enable [ICC v4](https://cameratico.com/tools/web-browser-color-management-test/) color management -> `gfx.color_management.enablev4` to _true_
 * Enable [color management](https://en.wikipedia.org/wiki/Color_management) everywhere -> `gfx.color_management.mode` to _true_
 
