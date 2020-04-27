@@ -97,11 +97,14 @@ This is where you would have to place the files once you have created the chrome
 
 The tilde character (~) refers to the current user's Home folder, so `~/Library is the /Macintosh HD/Users/(username)/Library` folder. For OS X 10.7 Lion and above, the `~/Library` folder is hidden by default.
 
-You can make them visible by typing the following in a terminal window.
+You can make them visible by either pressing a combination of keys:
 
+```
+CMD + SHIFT + .
+```
+... or issuing this command in the terminal:
 ```
 defaults write com.apple.finder AppleShowAllFiles TRUE
 killall Finder
 ```
-
-This will also cause any file icons to take on a hazy, 50% alpha look. To restore the old settings (hide the files and make the icons look normal) issue the same commands again, but enter FALSE instead of TRUE.
+This will also cause any file icons to take on a hazy, 50% alpha look. To restore the old settings (hide the files and make the icons look normal) press the same keys combination, or issue the commands again, but entering FALSE instead of TRUE.
