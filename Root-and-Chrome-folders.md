@@ -105,5 +105,3 @@ killall Finder
 ```
 
 This will also cause any file icons to take on a hazy, 50% alpha look. To restore the old settings (hide the files and make the icons look normal) issue the same commands again, but enter FALSE instead of TRUE.
-
-It will also turn dark the [Mozilla addons page](https://addons.mozilla.org), both the old and the new, the file explorer inside firefox, and the "view source of page" page.
