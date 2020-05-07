@@ -92,7 +92,7 @@ This is where you would have to place the files once you have created the chrome
 ~/Library/Mozilla/Firefox/Profiles/(profile folder)/chrome/
 ```
 
-The tilde character (~) refers to the current user's Home folder, so `~/Library is the /Macintosh HD/Users/(username)/Library` folder. For OS X 10.7 Lion and above, the `~/Library` folder is hidden by default.
+The tilde character (~) refers to the current user's Home folder, so `~/Library`is the `/Users/(username)/Library` folder. For OS X 10.7 Lion and above, the `~/Library` folder is hidden by default.
 
 You can make them visible by either pressing a combination of keys:
 
