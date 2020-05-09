@@ -5,7 +5,7 @@ Mozilla tends to change selectors every few releases, so what might work in cert
 
 If some function stopped working, use the [newest patcher](https://github.com/Izheil/Quantum-Nox-Firefox-Dark-Full-Theme/releases) available to re-patch the outdated files to the new version (an updated version might take a few days to appear for Nightly after a new release).
 
-If you aren't using the patcher (or if you are using Mac and it isn't available), and need to patch manually, make sure to **choose the most up-to-date files you need from the master branch**. Sometimes when selecting one release you might get redirected to the tag branch of that release (which will probably be outdated, since it's the start release of a new Firefox version), so **make sure you are on the master branch**.
+If you aren't using the patcher (or if you are using Mac and it isn't available), and need to patch manually, make sure to **choose the most up-to-date files you need from the master branch**. Sometimes when selecting one release you might get redirected to the tag branch of that release (which will probably be outdated, since it's the start release of a new Firefox version), so **[make sure you are on the master branch](https://github.com/Izheil/Quantum-Nox-Firefox-Dark-Full-Theme/tree/master/Multirow%20and%20other%20functions)**.
 
 Follow the explanations inside the [JS Loader](https://github.com/Izheil/Quantum-Nox-Firefox-Dark-Full-Theme/tree/master/Multirow%20and%20other%20functions/JS%20Loader) folder to patch manually, making sure that you got the folder locations correctly.
 
