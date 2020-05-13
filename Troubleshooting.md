@@ -9,15 +9,16 @@ If you aren't using the patcher (or if you are using Mac and it isn't available)
 
 Follow the explanations inside the [JS Loader](https://github.com/Izheil/Quantum-Nox-Firefox-Dark-Full-Theme/tree/master/Multirow%20and%20other%20functions/JS%20Loader) folder to patch manually, making sure that you got the folder locations correctly.
 
+### I copied one of the `.as.css` files from the CSS Tweaks folder to my chrome folder and I don't see any change
+By default you can use them copying their code to your `userChrome.css`.
+If you want to use any of these files as standalones, you can do so after patching your firefox with the [patcher](https://github.com/Izheil/Quantum-Nox-Firefox-Dark-Full-Theme/releases), or following the method explained in [JS Loader](https://github.com/Izheil/Quantum-Nox-Firefox-Dark-Full-Theme/tree/master/Multirow%20and%20other%20functions/JS%20Loader) folder.
+
 ### I am unsure if the files are being loaded at all
 If you placed all the files on both [the root and chrome folders](https://github.com/Izheil/Quantum-Nox-Firefox-Dark-Full-Theme/wiki/Chrome-and-Root-folders) correctly, the `*.uc.js` and `*.as.css` files inside your chrome folder should be getting read, but sometimes it's hard to know for sure if they actually are at all.
 
 For those cases you can use the [test file](https://raw.githubusercontent.com/Izheil/Quantum-Nox-Firefox-Dark-Full-Theme/master/Multirow%20and%20other%20functions/Other%20features/Test.as.css). Save it as `test.as.css` and place it in your chrome folder.
 
 If you see red borders around every element next time you start Firefox, both javascript and elevated CSS files are being read correctly.
-
-### I am using the python file instead of the executable, and it's getting the paths wrong
-If you are using a regular user instead of an administrator user (on windows) you will first need to run [FindNonRootID.bat](https://raw.githubusercontent.com/Izheil/Quantum-Nox-Firefox-Dark-Full-Theme/master/Installers/FindNonRootID.bat), which will create a temporary file that will help locate your user folder instead of the administrator profile folder. This is already bundled into the executable by default, so this problem only applies to the python file on windows.
 
 ### I used the patcher, all paths were correct, the patch was applied correctly, the files are loaded, but it still doesn't work
 If after checking all the previous steps it still doesn't work, [open a new issue](https://github.com/Izheil/Quantum-Nox-Firefox-Dark-Full-Theme/issues/new?assignees=&labels=&template=bug_report.md&title=%5BBUG%5D) and give as much details as you can to help debug the problem.
