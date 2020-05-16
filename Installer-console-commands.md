@@ -7,13 +7,14 @@ Quantum-Nox-installer.exe --multirow --tabs-below
 ... or the python file:
 
 ```
-python3 Quantum-Nox-installer.py --multirow --tabs-below
+python Quantum-Nox-installer.py --multirow --tabs-below
 ```
 
-You can also see all the commands with a small description using `-h` or `--help` when in an **elevated permissions console**, but **only in the python version** (the executables will only receive the arguments and run the commands you type, but won't give you any output).
+You can also see all the commands with a small description using `-h` or `--help` when in an **elevated permissions console**, but **only in the python version**. (the executables will only receive the arguments and run the commands you type, but won't give you any output).
+To run the commands, you don't need to start the console as administrator, but you will be prompted like in the regular patcher.
 
 ```
-python3 Quantum-Nox-installer.py --help
+python Quantum-Nox-installer.py --help
 ```
 
 ## The path arguments
@@ -131,14 +132,14 @@ You must remember that these options will only show any output when running **th
 This flag will show the default paths found by the patcher.
 
 ```
-python3 Quantum-Nox-Installer.py --print-defaults
+python Quantum-Nox-Installer.py --print-defaults
 ```
 
 ### `-s` or `--silent` will prevent non-error messages to be printed
 In the python version you will get messages for every action that was successfully completed, and for every error. This flag will only show the errors.
 
 ```
-python3 Quantum-Nox-Installer.py --silent
+python Quantum-Nox-Installer.py --silent
 ```
 
 ## Full examples
