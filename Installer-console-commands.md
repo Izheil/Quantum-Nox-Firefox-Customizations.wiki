@@ -10,7 +10,8 @@ Quantum-Nox-installer.exe --multirow --tabs-below
 python Quantum-Nox-installer.py --multirow --tabs-below
 ```
 
-You can also see all the commands with a small description using `-h` or `--help` when in an **elevated permissions console**, but **only in the python version**. (the executables will only receive the arguments and run the commands you type, but won't give you any output).
+You can also see all the commands with a small description using `-h` or `--help`.
+In windows, you will only be able to see the output of any of the arguments when in an **elevated permissions console**, and **only in the python version**. (the executables will only receive the arguments and run the commands you type, but won't give you any output).
 To run the commands, you don't need to start the console as administrator, but you will be prompted like in the regular patcher.
 
 ```
@@ -126,7 +127,9 @@ You can't set any other option with this one, since it will just be ignored.
 
 ## Debugging arguments
 The following are some debugging arguments that will help debug problems when using the patcher through the console.
-You must remember that these options will only show any output when running **the python version** through the console **as administrator**, or with elevated privileges.
+You must remember that these options will only show any output on windows when running **the python version** through the console **as administrator**, or with elevated privileges.
+
+On Linux the patcher will show the output just like the python file would on windows.
 
 ### `-pd` or `--print-defaults` will show the default paths
 This flag will show the default paths found by the patcher.
