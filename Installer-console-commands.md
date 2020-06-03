@@ -80,6 +80,23 @@ If we just wanted to use the default with menu on top:
 Quantum-Nox-installer.exe --tabs-below
 ```
 
+### `-mb` or `--megabar` to install megabar resizing disabler
+This sets the flag to install the megabar resizing disabler function, which will disable the resizing of the megabar until you click on the address bar by default.
+This has the following optional secondary option:
+* `-mbv` or `--megabar-version`: Has 2 valid values, 1 for disable resizing until focus, and 2 for disable resizing completelly.
+
+If we wanted to disable the megabar resizing completelly, we'd have to use it like:
+
+```
+Quantum-Nox-installer.exe --megabar -mbv 2
+```
+
+If we just wanted to use the default with menu on top:
+
+```
+Quantum-Nox-installer.exe --megabar
+```
+
 ### `-ft` or `--focus-tab` to install focus tabs on hover
 This sets the flag to install the focus tabs on hover function, which will default to have a 200ms delay before selection.
 It has the following optional secondary option:
