@@ -19,6 +19,7 @@ For the ones that can't, here are some `about:config` settings that fix a few of
 * Disable reader mode -> `reader.parse-on-load.enabled` to _false_
 * Disable Pocket -> `extensions.pocket.enabled` to _false_
 * Disable Media keys (the pause/stop/play buttons next to the volume controls, as well as pausing video/audio in firefox with global system keys) -> `media.hardwaremediakeys.enabled` to _false_
+* Disable service workers (used for website notifications mostly) -> `dom.serviceWorkers.enabled` to _false_
 * Enable [ICC v4](https://cameratico.com/tools/web-browser-color-management-test/) color management -> `gfx.color_management.enablev4` to _true_
 * Enable [color management](https://en.wikipedia.org/wiki/Color_management) everywhere -> `gfx.color_management.mode` to _true_
 
