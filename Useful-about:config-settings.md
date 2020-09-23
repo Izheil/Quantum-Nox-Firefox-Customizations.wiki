@@ -26,7 +26,7 @@ For the ones that can't, here are some `about:config` settings that fix a few of
 ### Cache path
 If you have an SSD and want to change the cache folders somewhere else, you should add these settings with the new path:
 * `browser.cache.disk.parent_directory`
-* `browser.cache.disk.parent_directory`
+* `browser.cache.offline.parent_directory`
 
 ### Privacy
 These are all telemetry related.
