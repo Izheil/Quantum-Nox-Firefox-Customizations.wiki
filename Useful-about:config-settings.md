@@ -34,7 +34,7 @@ These are all telemetry related.
 * `toolkit.telemetry.archive.enabled` to _false_
 * `toolkit.telemetry.bhrPing.enabled` to _false_
 * `toolkit.telemetry.enabled` to _false_
-* `toolkit.telemetry.server` to _""_
+* `toolkit.telemetry.server` to _""_ (By default is https://incoming.telemetry.mozilla.org)
 * `toolkit.telemetry.firstShutdownPing.enabled` to _false_
 * `toolkit.telemetry.newProfilePing.enabled` to _false_
 * `toolkit.telemetry.reportingpolicy.firstRun` to _false_
