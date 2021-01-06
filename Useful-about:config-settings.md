@@ -22,7 +22,7 @@ For the ones that can't, here are some `about:config` settings that fix a few of
 * Disable service workers (used for website notifications mostly) -> `dom.serviceWorkers.enabled` to _false_
 * Enable [ICC v4](https://cameratico.com/tools/web-browser-color-management-test/) color management -> `gfx.color_management.enablev4` to _true_
 * Enable [color management](https://en.wikipedia.org/wiki/Color_management) everywhere -> `gfx.color_management.mode` to _true_
-* Disable "other bookmarks" folder to appear to the right when it's not empty -> `browser.toolbars.bookmarks.2h2020` to _false_
+* Prevent "other bookmarks" folder to appear to the right when it's not empty -> `browser.toolbars.bookmarks.2h2020` to _false_
 
 ### Cache path
 If you have an SSD and want to change the cache folders somewhere else, you should add these settings with the new path:
