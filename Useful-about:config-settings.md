@@ -23,6 +23,7 @@ For the ones that can't, here are some `about:config` settings that fix a few of
 * Enable [ICC v4](https://cameratico.com/tools/web-browser-color-management-test/) color management -> `gfx.color_management.enablev4` to _true_
 * Enable [color management](https://en.wikipedia.org/wiki/Color_management) everywhere -> `gfx.color_management.mode` to _true_
 * Prevent "other bookmarks" folder to appear to the right when it's not empty -> `browser.toolbars.bookmarks.2h2020` to _false_
+* Force enable "Recommended by Pocket" despite not having Pocket enabled, or not being in the supported regions for it (U.S., Canada, U.K. and Germany) to show -> `browser.newtabpage.activity-stream.feeds.system.topstories` to _true_ (You can disable it in the same manner setting it to false)
 
 ### Cache path
 If you have an SSD and want to change the cache folders somewhere else, you should add these settings with the new path:
