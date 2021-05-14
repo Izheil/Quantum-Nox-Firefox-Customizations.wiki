@@ -1,5 +1,22 @@
 After a Firefox update, some functions might stop working. This is unavoidable until autoupdates are implemented, so this guide shall help you troubleshoot the most common problems that might arise during the installation of any of the javascript files inside any of the folders inside [Multirow and other functions](https://github.com/Izheil/Quantum-Nox-Firefox-Dark-Full-Theme/tree/master/Multirow%20and%20other%20functions).
 
+### I installed x function through the patcher and it doesn't work
+It could becaused by a few things:
+
+Some distributions of Linux (like Ubuntu Mate) [sometimes add extra configuration files to Firefox to change their home page](https://github.com/Izheil/Quantum-Nox-Firefox-Dark-Full-Theme/issues/119) or change other settings. Since the patcher uses the same method to override some configuration settings to apply the custom functions, having more than 1 config file trying to overwrite the "global configuration" setting will prevent the functions from being loaded.
+
+The patcher will tell you if it found a non-standard configuration file and prompt you to remove it. If you didn't remove it because you added specific configurations, you will have to merge the changes on a single file inside the `defaults/pref` path in Firefox [root folder](https://github.com/Izheil/Quantum-Nox-Firefox-Dark-Full-Theme/wiki/Chrome-and-Root-folders#firefox-root-folder).
+
+For example, on Ubuntu Mate, the path you'd have to check would be:
+
+```
+/usr/lib/firefox/browser/defaults/pref
+```
+
+The only files that should be there would be `channel-prefs.js` and `config-prefs.js` after patching.
+
+Other reasons might be that a Firefox update broke the function you installed, in which case you'd have to check the following section.
+
 ### Some function stopped working after the lastest Firefox update
 Mozilla tends to change selectors every few releases, so what might work in certain release might stop working in the next 2 releases.
 
@@ -20,5 +37,5 @@ For those cases you can use the [test file](https://raw.githubusercontent.com/Iz
 
 If you see red borders around every element next time you start Firefox, both javascript and elevated CSS files are being read correctly.
 
-### I used the patcher, all paths were correct, the patch was applied correctly, the files are loaded, but it still doesn't work
+### I used the patcher, all paths were correct, there weren't extra config files on the root folder, the patch was applied correctly, the files are loaded, but it still doesn't work
 If after checking all the previous steps it still doesn't work, [open a new issue](https://github.com/Izheil/Quantum-Nox-Firefox-Dark-Full-Theme/issues/new?assignees=&labels=&template=bug_report.md&title=%5BBUG%5D) and give as much details as you can to help debug the problem.
