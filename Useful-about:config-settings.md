@@ -15,7 +15,6 @@ For the ones that can't, here are some `about:config` settings that fix a few of
 
 ### Other features
 * Disable "Enable remote debugging" prompt when accessing the browser developer tools -> `devtools.debugger.prompt-connection` to _false_
-* Opened new tabs to appear at the end of the tab list (instead of next to current active tab) -> `browser.tabs.insertRelatedAfterCurrent` to _false_
 * Disable reader mode -> `reader.parse-on-load.enabled` to _false_
 * Disable Pocket -> `extensions.pocket.enabled` to _false_
 * Disable Media keys (the pause/stop/play buttons next to the volume controls when watching a video or audio, as well as pausing video/audio in firefox with media keys) -> `media.hardwaremediakeys.enabled` to _false_
