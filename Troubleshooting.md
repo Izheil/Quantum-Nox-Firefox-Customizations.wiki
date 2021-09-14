@@ -20,11 +20,17 @@ Other reasons might be that a Firefox update broke the function you installed, i
 ### Some function stopped working after the lastest Firefox update
 Mozilla tends to change selectors every few releases, so what might work in certain release might stop working in the next 2 releases.
 
-If some function stopped working, use the [newest patcher](https://github.com/Izheil/Quantum-Nox-Firefox-Dark-Full-Theme/releases) available to re-patch the outdated files to the new version (an updated version might take a few days to appear for Nightly after a new release).
+If some function stopped working, first make sure that you are using the [newest patcher](https://github.com/Izheil/Quantum-Nox-Firefox-Dark-Full-Theme/releases) available to re-patch the outdated files to the new version (an updated version might take a few days to appear for Nightly after a new release).
 
 If you aren't using the patcher (or if you are using Mac and it isn't available), and need to patch manually, make sure to **choose the most up-to-date files you need from the master branch**. Sometimes when selecting one release you might get redirected to the tag branch of that release (which will probably be outdated, since it's the start release of a new Firefox version), so **[make sure you are on the master branch](https://github.com/Izheil/Quantum-Nox-Firefox-Dark-Full-Theme/tree/master/Multirow%20and%20other%20functions)**.
 
-Follow the explanations inside the [JS Loader](https://github.com/Izheil/Quantum-Nox-Firefox-Dark-Full-Theme/tree/master/Multirow%20and%20other%20functions/JS%20Loader) folder to patch manually, making sure that you got the folder locations correctly.
+Follow the explanations inside the [JS Loader](https://github.com/Izheil/Quantum-Nox-Firefox-Dark-Full-Theme/tree/master/Multirow%20and%20other%20functions/JS%20Loader) folder to patch manually, making sure that you got the folder locations correctly if patching manually.
+
+If the function is still not working, try these steps before opening an issue:
+
+1. Go to `about:profiles`, and open the "local directory" of the profile folder you are using. Locate the folder named "startupCache", and delete it's contents while having Firefox closed.
+2. Start Firefox on [Safe mode](https://support.mozilla.org/en-US/kb/diagnose-firefox-issues-using-troubleshoot-mode), and then back to normal mode.
+3. Try switching to a different profile, and then back to your old one (you may need to create a new profile for this).
 
 ### I copied one of the `.as.css` files from the CSS Tweaks folder to my chrome folder and I don't see any change
 By default you can use them copying their code to your `userChrome.css`.
