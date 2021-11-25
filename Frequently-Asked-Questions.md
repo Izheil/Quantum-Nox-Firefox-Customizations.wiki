@@ -18,6 +18,13 @@ If you instead are only using the multi-row files, make sure that you patched fi
 ## The pre-loading screen of websites is still white, how can I change this?
 The fastest way to solve the "blinking" white screen is to change the default web background color on Firefox settings > General > "Colors..." button > Background, which will make the blinking disappear and be changed to the color you set up. This, although, can cause some issues on some very few and specific pages like BBC, where they don't set a background color to override the one set here (the number of sites with this problem is very small, most sites override the background color set by this setting).
 
+If not using userChrome from this theme, you will also have to add this to your userChrome.css file:
+
+``` CSS
+/* v Fix to make the pre-render loading page dark instead of white v */
+#tabbrowser-tabpanels, #appcontent {background-color: #202025 !important}
+```
+
 ## The tabs toolbar background has the default windows 7 color instead of dark colors.
 Since this only happens when not using a persona, either install a lightweight theme, or uncomment the rule in line 38 (#TabsToolbar one) on `userChrome.css`. To do so, just delete the ending "/*" in the line above it.
 
