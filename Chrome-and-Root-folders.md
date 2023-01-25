@@ -136,13 +136,13 @@ Where the Firefox64 corresponds to a 64-bits system (most modern computers will 
 On Linux, you can find the root folder by default in this path:
 
 ```
-/usr/lib/firefox/browser
+/usr/lib/firefox
 ```
 
 In some cases you might find a difference between 32 and 64 bits program installation paths in Linux, in that case you'd find the path here:
 
 ```
-/usr/lib64/firefox/browser
+/usr/lib64/firefox
 ```
 
 The installation directory path may also vary depending on the distribution, and if you use a package manager to install the application from their repository.
