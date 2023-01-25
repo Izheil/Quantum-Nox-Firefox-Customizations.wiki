@@ -147,6 +147,12 @@ In some cases you might find a difference between 32 and 64 bits program install
 
 The installation directory path may also vary depending on the distribution, and if you use a package manager to install the application from their repository.
 
+For **snap** or **flatpak**, you don't have to install the root files on the actual root folder of the firefox installation, but instead, according to [this bugzilla](https://bugzilla.mozilla.org/show_bug.cgi?id=1785278) on:
+
+```
+/etc/firefox
+```
+
 
 ### Mac
 On Mac, you can find the root folder in this path:
