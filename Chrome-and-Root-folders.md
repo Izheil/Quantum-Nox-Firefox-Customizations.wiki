@@ -58,7 +58,7 @@ C:\FirefoxPortable\Data\Profile\chrome\
 
 
 ### Linux
-Profile folders are located in this other location on Linux:
+Profile folders are located in this other location on Linux for a regular installation (for **flatpak** or **snap** you will have to find your profile folder from about:profiles > copy the ending folder from the path > search for that folder name on the flatpak/snap path of firefox, since it will NOT show the right path in the about: pages for those installations):
 
 ```
 /home/(Your-username)/.mozilla/firefox/(profile folder)
@@ -73,7 +73,6 @@ This is where you would have to place the files once you have created the chrome
 ```
 
 The ".mozilla" folder is a hidden folder. To show hidden files in Nautilus (Gnome desktop's default file browser), choose "View -> Show Hidden Files". On others such as Dolphin (Kubuntu's default file browser), you'd have to choose "Control -> Hidden files"
-
 
 ### Mac
 On Mac, profile folders are in one of these locations:
