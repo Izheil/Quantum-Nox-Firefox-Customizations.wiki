@@ -1,4 +1,4 @@
-**To change the colors of your Firefox you have to use [`userChrome.css`](https://github.com/Izheil/Quantum-Nox-Firefox-Dark-Full-Theme/blob/master/Full%20dark%20theme/userChrome.css)**. To modify the one provided here, the only thing you'd have to do is change the values of the variables at the top of the file (as far as you know some 
+**To change the colors of your Firefox you have to use [`userChrome.css`](https://github.com/Izheil/Quantum-Nox-Firefox-Customizations/blob/master/Full%20dark%20theme/userChrome.css)**. To modify the one provided here, the only thing you'd have to do is change the values of the variables at the top of the file (as far as you know some 
 basic css or [color coding](https://www.w3schools.com/colors/colors_picker.asp), it shouldn't be too hard, since the variable names are descriptive of what they change) using notepad, or some code editing program (such as notepad++ on Windows).
 
 For example, if you want to change the background color of the address bar to pure black, you could use either `#000000` or `rgb(0,0,0)` inside the `--lwt-toolbar-field-background-color` variable: 
