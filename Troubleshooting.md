@@ -44,4 +44,4 @@ For those cases you can use the [test file](https://raw.githubusercontent.com/Iz
 If you see red borders around every element next time you start Firefox, both javascript and elevated CSS files are being read correctly.
 
 ### I used the patcher, all paths were correct, there weren't extra config files on the root folder, the patch was applied correctly, the files are loaded, but it still doesn't work
-If after checking all the previous steps it still doesn't work, [open a new issue](https://github.com/Izheil/Quantum-Nox-Firefox-Customizations/issues/new?assignees=&labels=&template=bug_report.md&title=%5BBUG%5D) and give as much details as you can to help debug the problem.
+If after checking all the previous steps it still doesn't work, go to the [discussions section](https://github.com/Izheil/Quantum-Nox-Firefox-Customizations/discussions) and check if there is any thread with a similar issue, if not, open a new thread and give as much details as you can to help debug the problem.
