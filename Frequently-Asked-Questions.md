@@ -1,5 +1,5 @@
 ## How do I submit an issue?
-Issues are open, so click the issues tab below the repository name link on top of the page, and try to be as descriptive as you can be with the problem you found in any of the files of this repository. Any problem that is NOT directly related to any of the files here will be closed without further warning.
+Check if there isn't already a matching issue on the [discussions section](https://github.com/Izheil/Quantum-Nox-Firefox-Customizations/discussions) of the repository, and if there isn't open a new general section and ask about the issue so that anyone can help you.
 
 ## Why isn't there an installer for the full theme for Firefox?
 The theme here was created back when the default dark theme didn't cover any `about:` page, nor any menu/sidebar, and when no other full theme existed. Since then, **Firefox default dark theme was updated to cover many of these elements (if still missing some dialogs), so there isn't much of a need for an external theme anymore**. If you are using Windows or any other OS that paints all program dialogs white, you can install any custom theme to paint them dark (there are plenty in deviantart), which will also affect Firefox dialogs.
