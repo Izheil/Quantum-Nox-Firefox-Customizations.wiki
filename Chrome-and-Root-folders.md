@@ -1,15 +1,15 @@
 There are 2 relevant folders that we modify to patch Firefox:
 
-* [The chrome folder](https://github.com/Izheil/Quantum-Nox-Firefox-Dark-Full-Theme/wiki/Chrome-and-Root-folders#chrome-folder)
-  * [Windows](https://github.com/Izheil/Quantum-Nox-Firefox-Dark-Full-Theme/wiki/Chrome-and-Root-folders#windows)
-    * [Firefox portable](https://github.com/Izheil/Quantum-Nox-Firefox-Dark-Full-Theme/wiki/Chrome-and-Root-folders#firefox-portable)
-  * [Linux](https://github.com/Izheil/Quantum-Nox-Firefox-Dark-Full-Theme/wiki/Chrome-and-Root-folders#linux)
-  * [Mac](https://github.com/Izheil/Quantum-Nox-Firefox-Dark-Full-Theme/wiki/Chrome-and-Root-folders#mac)
-* [The root folder](https://github.com/Izheil/Quantum-Nox-Firefox-Dark-Full-Theme/wiki/Chrome-and-Root-folders#firefox-root-folder)
-  * [Windows](https://github.com/Izheil/Quantum-Nox-Firefox-Dark-Full-Theme/wiki/Chrome-and-Root-folders#windows-1)
-    * [Firefox portable](https://github.com/Izheil/Quantum-Nox-Firefox-Dark-Full-Theme/wiki/Chrome-and-Root-folders#firefox-portable-1)
-  * [Linux](https://github.com/Izheil/Quantum-Nox-Firefox-Dark-Full-Theme/wiki/Chrome-and-Root-folders#linux-1)
-  * [Mac](https://github.com/Izheil/Quantum-Nox-Firefox-Dark-Full-Theme/wiki/Chrome-and-Root-folders#mac-1)
+* [The chrome folder](#chrome-folder)
+  * [Windows](#windows)
+    * [Firefox portable](#firefox-portable)
+  * [Linux](#linux)
+  * [Mac](#mac)
+* [The root folder](#firefox-root-folder)
+  * [Windows](#windows-1)
+    * [Firefox portable](#firefox-portable-1)
+  * [Linux](#linux-1)
+  * [Mac](#mac-1)
 
 # Chrome folder
 The fastest way to find it is to just type `about:support` on the URL bar of your firefox, and then click the **open folder** button inside the _profile folder_ section. After this, your profile folder will be open.
