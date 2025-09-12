@@ -4,7 +4,7 @@ The most relevant to note should be:
 * **Enable the use of `userChrome.css` and `userContent.css`** -> `toolkit.legacyUserProfileCustomizations.stylesheets` to _true_
 
 ### Some Tab Mix Plus features
-Most of the functions of TMP can be replaced with CSS or JS like [multi-row tabs](https://github.com/Izheil/Quantum-Nox-Firefox-Dark-Full-Theme/tree/master/Multirow%20and%20other%20functions/Multirow%20tabs), [keep the close button on tabs always visible](https://github.com/Izheil/Quantum-Nox-Firefox-Dark-Full-Theme/tree/master/CSS%20tweaks), [focus tab on hover](https://github.com/Izheil/Quantum-Nox-Firefox-Dark-Full-Theme/tree/master/Multirow%20and%20other%20functions/Other%20experimental%20features#Switch-to-tab-on-hoverucjs), and color-coding tabs when they are loaded, unloaded ([CSS Tweaks section](https://github.com/Izheil/Quantum-Nox-Firefox-Dark-Full-Theme/tree/master/CSS%20tweaks), inside `Tab-related-Tweaks.css`), or through extensions like [Tab Session Manager](https://addons.mozilla.org/es/firefox/addon/tab-session-manager/) and [Undo Closed Tab](https://addons.mozilla.org/en-US/firefox/addon/undoclosetabbutton/).
+Most of the functions of TMP can be replaced with CSS or JS like [multi-row tabs](https://github.com/Izheil/Quantum-Nox-Firefox-Customizations/tree/master/Multirow%20and%20other%20functions/Multirow%20tabs), [keep the close button on tabs always visible](https://github.com/Izheil/Quantum-Nox-Firefox-Customizations/tree/master/CSS%20tweaks), [focus tab on hover](https://github.com/Izheil/Quantum-Nox-Firefox-Customizations/tree/master/Multirow%20and%20other%20functions/Other%20experimental%20features#Switch-to-tab-on-hoverucjs), and color-coding tabs when they are loaded, unloaded ([CSS Tweaks section](https://github.com/Izheil/Quantum-Nox-Firefox-Customizations/tree/master/CSS%20tweaks), inside `Tab-related-Tweaks.css`), or through extensions like [Tab Session Manager](https://addons.mozilla.org/es/firefox/addon/tab-session-manager/) and [Undo Closed Tab](https://addons.mozilla.org/en-US/firefox/addon/undoclosetabbutton/).
 For the ones that can't, here are some `about:config` settings that fix a few of them:
 * To keep FF open even after closing the last tab -> `browser.tabs.closeWindowWithLastTab` to _false_.
 * To open a search result typed on the URL bar on a new tab -> `browser.urlbar.openintab` to _true_.
@@ -47,3 +47,9 @@ These are all telemetry related.
 * `datareporting.healthreport.uploadEnabled` to _false_
 * `browser.newtabpage.activity-stream.feeds.telemetry` to _false_
 * `browser.newtabpage.activity-stream.telemetry` to _false_
+
+### IA Features
+* `browser.ml.chat.enabled` to _false_
+* `browser.ml.chat.menu` to _false_
+* `browser.ml.enable` to _false_
+* `browser.ml.linkPreview.shift` to _false_
